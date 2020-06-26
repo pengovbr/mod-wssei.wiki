@@ -14,7 +14,7 @@ Clique abaixo para orientações de instalação do Módulo Rest no SEI bem como
 
 Clique abaixo para acessar a documentação disponível da API Rest 
 
-[Documentação da API](docs/README.md)
+[Documentação da API](docs-README.md)
 
 ## Profissionais Testers e Integradores
 
@@ -22,4 +22,4 @@ Clique abaixo para acessar a documentação disponível da API Rest
 
 Confira abaixo como rodar os testes funcionais já escritos em seu ambiente de testes do SEI ou em sua máquina local.
 
-[Testes da API](testes/README.md)
+[Testes da API](testes-README.md)
