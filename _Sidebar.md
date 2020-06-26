@@ -1,6 +1,7 @@
 * [Home](Home)
-    * Instalação - Config
-    * Doc API
+    * Instalação - Configuração
+    * Documentação API - Postman
     * Testes
-        * principal
-        * api
+        * Organização
+        * Projeto Postman Testes
+        * Switch de Testes Completa
