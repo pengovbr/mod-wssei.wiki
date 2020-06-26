@@ -16,8 +16,8 @@ Dúvidas com o utilitário Postman bem como sua filosofia de uso podem ser sanad
 
 ### Download do Projeto Postman
 
-- [Postman Collection](postman/MD-WSSEI.postman_collection.json)
-- [Postman Environment]("postman/SEI-Nuvem.postman_environment.json")
+- docs/postman/MD-WSSEI.postman_collection.json
+- docs/postman/SEI-Nuvem.postman_environment.json
 
 Breve explicação sobre os arquivos, abaixo.
 
