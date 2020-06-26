@@ -10,7 +10,7 @@ Aqui encontram-se os testes funcionais escritos até então para a API
 Arquivos necessários para rodar os cenários de testes.
 Coleção de testes Postman, arquivo de environment e assets para upload de arquivos
 
-Maiores informações do Postman:  [clique aqui](testesPostman.md)
+Maiores informações do Postman:  [clique aqui](testesPostman)
 
 ### SeleniumIDE
 
@@ -24,7 +24,7 @@ Descontinuado. Ignorem essa pasta
 
 Para orientações de como rodar um cenário completo dos testes você precisará criar um ambiente do SEI zerado, veja as orientações abaixo.
 
-[Cenário Completo](testesCompletos.md)
+[Cenário Completo](testesCompletos)
 
 ---
 
