@@ -92,4 +92,4 @@ chamado na Central de Atendimento do  PEN([https://portaldeservicos.planejamento
 4. Informar o usuário e a senha do SEI, e iniciar o uso do aplicativo
 
 ---
-[Retornar ao Início](README.md)
+[Retornar ao Início](HOME)
