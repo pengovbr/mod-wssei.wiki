@@ -1,12 +1,12 @@
 [Home](Home)
 
-* Instalação
-* Documentação
+* [Instalação](principalInstrucoesWssei)
+* [Documentação](docsREADME)
 
 ***
 
 Testes
 
-* Organização
-* Testes Cenários
-* Switch de Testes
+* [Organização](testesREADME)
+* [Cenários Disponíveis](testesPostman)
+* [Switch de Testes](testesCompletos)
