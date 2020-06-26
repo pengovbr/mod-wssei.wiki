@@ -35,6 +35,8 @@ Obs: será necessário alterar a url para onde aponta o SEI no SeleniumIDE
 
 Agora sim, com o ambiente no ar, pré carregado e configurado com os usuários, podemos finalmente chamar os testes da API.
 
+[Rodar Cenários Concebidos](testesPostman)
+
 Não vamos entrar em detalhes, pois o próprio projeto de testes Postman tem essa informação. Ele vai rodar criação de processos, download e upload de docs, testes de assinatura, cargos, acompanhamento, login com users em diferentes unidades, tramitação entre unidades, cargas diversas etc.
 
 ---
