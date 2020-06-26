@@ -1,6 +1,6 @@
 # Testes da API
 
-Aqui encontram-se os testes funcionais escritos até então para a API
+Na pasta "testes" do projeto, no repositório, encontram-se os testes funcionais escritos até então para a API
 
 ## Organização das Pastas
 
