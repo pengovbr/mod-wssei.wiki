@@ -6,7 +6,7 @@
 
 Clique abaixo para orientações de instalação do Módulo Rest no SEI bem como acessar e registrar o APP do SEI
 
-[Instruções de Instalação e Configuração](ReadmeInstrucoesWssei.md)
+[Instruções de Instalação e Configuração](principalInstrucoesWssei)
 
 ## Profissionais Desenvolvedores
 
