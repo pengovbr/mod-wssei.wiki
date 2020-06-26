@@ -53,4 +53,4 @@ Temos também a disposição um cenário de teste completo tomando por base um S
 Maiores detalhes acesse a área de Teste nesse projeto clicando aqui [Testes da API](../testes/README.md)
 
 ---
-[Retornar ao Início](../README.md)
+[Retornar ao Início](Home)
