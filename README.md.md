@@ -14,7 +14,7 @@ Clique abaixo para orientações de instalação do Módulo Rest no SEI bem como
 
 Clique abaixo para acessar a documentação disponível da API Rest 
 
-[Documentação da API](docs/README.md)
+[Documentação da API](docs-README.md)
 
 ## Profissionais Testers e Integradores
 
