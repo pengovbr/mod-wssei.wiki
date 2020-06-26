@@ -8,5 +8,5 @@
 Testes
 
 * [Organização](testesREADME)
-* [Cenários Disponíveis](testesPostman)
 * [Switch de Testes](testesCompletos)
+* [Cenários Disponíveis](testesPostman)
