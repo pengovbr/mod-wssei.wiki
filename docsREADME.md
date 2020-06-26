@@ -18,6 +18,7 @@ Dúvidas com o utilitário Postman bem como sua filosofia de uso podem ser sanad
 
 - docs/postman/MD-WSSEI.postman_collection.json
 - docs/postman/SEI-Nuvem.postman_environment.json
+* caminhos relativos no repositório do github
 
 Breve explicação sobre os arquivos, abaixo.
 
