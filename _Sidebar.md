@@ -1,13 +1,11 @@
 [Home](Home)
 
-***
-
 * Instalação
 * Documentação
 
-Testes
-
 ***
+
+Testes
 
 * Organização
 * Testes Cenários
