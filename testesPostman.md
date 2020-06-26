@@ -18,6 +18,6 @@ Para rodar os testes em Postman:
 - Execute o teste
 
 ---
-[Retornar para Testes](testesREADME.md)
+[Retornar para Testes](testesREADME)
 
 [Retornar ao Início](Home)
