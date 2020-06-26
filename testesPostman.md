@@ -1,6 +1,6 @@
 # Testes da API - Postman
 
-Na pasta Postman estão os testes para serem executados via aplicação ou Newman
+Na pasta testes/Postman estão os testes para serem executados via aplicação ou Newman
 
 ## Postman
 Para rodar os testes em Postman:
