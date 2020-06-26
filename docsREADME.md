@@ -16,13 +16,16 @@ Dúvidas com o utilitário Postman bem como sua filosofia de uso podem ser sanad
 
 ### Download do Projeto Postman
 
+** caminhos relativos no repositório do github: **
+
 - docs/postman/MD-WSSEI.postman_collection.json
 - docs/postman/SEI-Nuvem.postman_environment.json
-* caminhos relativos no repositório do github
 
 Breve explicação sobre os arquivos, abaixo.
 
 ### Postman da API - mod_wssei
+
+docs/postman/MD-WSSEI.postman_collection.json
 
 Projeto Postman elaborado pelos desenvolvedores da API para facilitar o uso por terceiros.
 
@@ -41,6 +44,8 @@ Os serviços estão separados por categorias e em cada categoria existe um ou ma
 
 
 ### Environment para Uso
+
+docs/postman/SEI-Nuvem.postman_environment.json
 
 O arquivo de environment serve para informar os parâmetros referentes ao ambiente. Inicialmente, você irá alterar o campo "baseurl" que indica onde encontra-se o SEI. 
 
